@@ -307,6 +307,16 @@ body.pres .nav{opacity:.15;transition:opacity .3s}body.pres .nav:hover{opacity:1
 .flow .s{min-height:10cqw}
 
 /* ====== v4 ====== */
+@media (min-width:1100px){
+ body:not(.pres){--sw:min(calc(100vw - var(--tw) - 48px),calc((100vh - 40px)*16/9))!important}
+ body:not(.pres) .deck{padding:0 0 0 calc(var(--tw) + 24px)!important;padding-right:24px!important}
+ body:not(.pres) .slide{margin:0 auto!important;position:relative}
+ body:not(.pres) .deck>.slide{margin-top:calc((100vh - var(--sw)*9/16)/2)!important;margin-bottom:calc((100vh - var(--sw)*9/16)/2)!important}
+ .deck{display:flow-root}
+}
+.toc a{font-size:14px!important}.toc .tp,.toc a:not(.tp ~ a){font-size:12.5px!important}
+.toc .th{height:190px!important}
+
 /* căn đều 2 bên toàn bộ */
 .cbk b{text-align:center!important}.sp.l{padding-right:6.4cqw!important}.sp.r{padding-left:6.4cqw!important}
 .slide p,.slide li,.slide .callout,.chips.g span,.qchips span,.hb span,.strip span{text-align:justify!important;text-align-last:left!important}
@@ -397,7 +407,7 @@ body.pres.toc-on .toc{display:none!important}
 .ch span{opacity:.1!important;font-size:7cqw!important;top:auto!important;bottom:-1.6cqw}.ch h4{position:relative;z-index:1}
 .pipe span{white-space:nowrap}
 
-:root{--tw:300px}
+:root{--tw:340px}
 .hd{top:1.7cqw!important;height:8cqw}
 .bd{top:11.6cqw!important;bottom:4.4cqw!important}
 .toc{padding:14px 12px 20px}
