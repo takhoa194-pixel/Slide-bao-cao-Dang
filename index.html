@@ -307,6 +307,62 @@ body.pres .nav{opacity:.15;transition:opacity .3s}body.pres .nav:hover{opacity:1
 .flow .s{min-height:10cqw}
 
 /* ====== v4 ====== */
+/* căn đều 2 bên toàn bộ */
+.cbk b{text-align:center!important}.sp.l{padding-right:6.4cqw!important}.sp.r{padding-left:6.4cqw!important}
+.slide p,.slide li,.slide .callout,.chips.g span,.qchips span,.hb span,.strip span{text-align:justify!important;text-align-last:left!important}
+.mc p,.pil p,.hero p,.dpanel p,.bigx p,.kpi .s,.kpi .l,.end p,.core small,.md span,.tagline,.tl .card p{text-align:justify!important;text-align-last:center!important}
+.chips.g span{padding:.7cqw 1.1cqw!important}
+
+.vstep{flex:1;justify-content:space-evenly!important;gap:0!important;margin-top:.6cqw}
+.vs>div{flex:1;min-width:0}.vs p{padding-right:1cqw}
+
+.tile{padding:1.1cqw 2.4cqw 1.1cqw 1.4cqw!important}.tile>div{flex:1;min-width:0}
+.tile p,.krow p,.rk p,.nr p,.hcard p{text-align:justify!important;text-align-last:left;hyphens:none}
+.krow,.rk{padding-right:2.2cqw!important}.krow>div:last-child,.rk>div:last-child{flex:1;min-width:0}
+
+.slide.cover .drum,.slide.end .drumw{animation:none!important}
+.cover .drum{opacity:.09!important}.end .drumw{opacity:.14!important}
+
+.hcard>.ic{order:-1}
+
+.hcard.rt,.hcard{text-align:left!important}.hcard p,.hcard.rt p{text-align:justify!important;text-align-last:left}.hcard>div{flex:1;min-width:0}
+
+.sec-list{gap:1.5cqw!important}
+.sec-list div{padding:1.05cqw 1.5cqw!important;display:flex!important;align-items:center;gap:1.2cqw}
+.sec-list div::before{flex:none;width:2.8cqw!important;text-align:center;margin:0!important;position:static!important;transform:none!important}
+
+.ms::before{display:none!important}
+.mi::before{content:'';grid-row:2;grid-column:1;align-self:center;justify-self:stretch;height:.7cqw;margin:0 -.75cqw;background:var(--a);z-index:0}
+.mi:first-child::before{border-radius:1cqw 0 0 1cqw;margin-left:-1cqw}.mi:last-child::before{border-radius:0 1cqw 1cqw 0;margin-right:-1cqw}
+.md{grid-column:1}
+
+.mi{grid-template-rows:minmax(0,1fr) auto minmax(0,1fr)!important}
+
+.ms{margin-bottom:1.6cqw!important}.md{width:7.6cqw!important;height:7.6cqw!important}
+.mi.dn .mc{margin-top:1.2cqw!important}.mi.up .mc{margin-bottom:1.2cqw!important}
+.strip{margin-top:0!important}
+/* chuyển cảnh */
+@keyframes tHd{from{opacity:0;transform:translateY(-2.5cqw)}to{opacity:1;transform:none}}
+@keyframes tBd{from{opacity:0;transform:translateX(5cqw) scale(.985)}to{opacity:1;transform:none}}
+@keyframes tL{from{opacity:0;transform:translateX(-8cqw)}to{opacity:1;transform:none}}
+@keyframes tR{from{opacity:0;transform:translateX(8cqw)}to{opacity:1;transform:none}}
+@keyframes tZ{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+.slide.in .hd{animation:tHd .7s cubic-bezier(.2,.7,.2,1) both}
+.slide.in .bd{animation:tBd .8s cubic-bezier(.2,.7,.2,1) .1s both}
+.slide.in .sx .sl{animation:tL .8s cubic-bezier(.2,.7,.2,1) both}
+.slide.in .sx .sr{animation:tR .8s cubic-bezier(.2,.7,.2,1) .1s both}
+.slide.in.cover>*,.slide.in.end>*{animation:tZ .9s cubic-bezier(.2,.7,.2,1) both}
+@media print{.slide .hd,.slide .bd,.slide .sx>*,.slide.cover>*,.slide.end>*{animation:none!important}}
+
+.donut b b{font-size:inherit;color:inherit}.mx b{font-weight:800}
+
+body.pres{--sw:min(calc(100vw - var(--tw)),100vh*16/9)!important}
+body.pres .deck{padding:0 0 0 var(--tw)!important}
+body.pres .toc{display:block!important;width:var(--tw)!important;box-shadow:4px 0 20px rgba(0,0,0,.35)!important}
+body.pres.toc-on{--sw:min(100vw,100vh*16/9)!important}
+body.pres.toc-on .deck{padding:0!important}
+body.pres.toc-on .toc{display:none!important}
+
 .toc a:not(.tp ~ a){background:linear-gradient(90deg,#D21A2A,#9E0C1B);color:#FFE7A3;border-left:4px solid #F5C842!important;border-radius:7px!important;padding:8px 10px!important;margin:6px 0!important;font-size:12px!important;font-weight:800;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .toc a:not(.tp ~ a).on{background:linear-gradient(90deg,#FFE7A3,#F5C842);color:#7A0A12}
 
@@ -521,10 +577,10 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
 <section class="slide" data-part="01 · Đặc điểm tình hình" data-title="Bối cảnh năm 2026">
  <div class="bd">
   <div class="grid hub" style="flex:1">
-   <div class="hcard" style="--a:#C8102E"><i class="ic lg" data-i="star"></i><div><h4>Sự kiện chính trị</h4><p>Đại hội đại biểu toàn quốc lần thứ XIV của Đảng; bầu cử đại biểu Quốc hội khóa XVI và HĐND các cấp nhiệm kỳ 2026–2031.</p></div></div>
+   <div class="hcard" style="--a:#C8102E"><div><h4>Sự kiện chính trị</h4><p>Đại hội đại biểu toàn quốc lần thứ XIV của Đảng; bầu cử đại biểu Quốc hội khóa XVI và HĐND các cấp nhiệm kỳ 2026–2031.</p></div><i class="ic lg" data-i="star"></i></div>
    <div class="core"><span>BỐI CẢNH</span><b>2026</b><small>Thời cơ đan xen thách thức</small></div>
    <div class="hcard rt" style="--a:#D99A00"><div><h4>Sắp xếp tổ chức đảng</h4><p>Đảng bộ PV GAS chuyển về trực thuộc Đảng bộ xã Nhà Bè, TP. Hồ Chí Minh (KL 208-KL/TW, QĐ 101-QĐ/ĐU).</p></div><i class="ic lg" data-i="flag"></i></div>
-   <div class="hcard" style="--a:#E0621B"><i class="ic lg" data-i="warn"></i><div><h4>Khủng hoảng năng lượng</h4><p>Xung đột Trung Đông cuối 02/2026 gây gián đoạn nghiêm trọng chuỗi cung – cầu LPG, LNG toàn cầu.</p></div></div>
+   <div class="hcard" style="--a:#E0621B"><div><h4>Khủng hoảng năng lượng</h4><p>Xung đột Trung Đông cuối 02/2026 gây gián đoạn nghiêm trọng chuỗi cung – cầu LPG, LNG toàn cầu.</p></div><i class="ic lg" data-i="warn"></i></div>
    <div class="hcard rt" style="--a:#8E0E14"><div><h4>Tái cơ cấu doanh nghiệp</h4><p>Sáp nhập Công ty Chế biến Khí Vũng Tàu và Công ty Vận chuyển Khí Đông Nam Bộ thành Chi nhánh KĐN.</p></div><i class="ic lg" data-i="factory"></i></div>
   </div>
   <div class="callout">Ngay từ đầu năm, Đảng ủy, lãnh đạo KĐN tập trung lãnh đạo, chỉ đạo triển khai đồng bộ, toàn diện các nghị quyết, chương trình hành động và kế hoạch công tác.</div>
@@ -535,9 +591,9 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
  <div class="bd">
   <div class="grid ms" style="flex:1">
    <div class="mi up" style="--a:#C8102E"><div class="mc"><span class="doc">KH 55-KH/ĐU</span><p>Phòng, chống tham nhũng, lãng phí, tiêu cực năm 2026</p></div><div class="md"><b>12</b><span>THÁNG 02</span></div></div>
-   <div class="mi dn" style="--a:#D99A00"><div class="mc"><span class="doc">NQ 24-NQ/ĐU · TCT</span><p>Lãnh đạo thực hiện nhiệm vụ SXKD năm 2026</p></div><div class="md"><b>25</b><span>THÁNG 02</span></div></div>
-   <div class="mi up" style="--a:#8E0E14"><div class="mc"><span class="doc">NQ 54-NQ/ĐU</span><p>Cụ thể hóa Nghị quyết 24 phù hợp chức năng, nhiệm vụ KĐN</p></div><div class="md"><b>16</b><span>THÁNG 03</span></div></div>
-   <div class="mi dn" style="--a:#E0621B"><div class="mc"><span class="doc">CTr 18-CTr/ĐU · TCT</span><p>Thực hiện Nghị quyết Đại hội XIV của Đảng</p></div><div class="md"><b>25</b><span>THÁNG 03</span></div></div>
+   <div class="mi dn" style="--a:#D99A00"><div class="mc"><span class="doc">NQ 24-NQ/ĐU · TCT</span><p>Lãnh đạo nhiệm vụ SXKD năm 2026</p></div><div class="md"><b>25</b><span>THÁNG 02</span></div></div>
+   <div class="mi up" style="--a:#8E0E14"><div class="mc"><span class="doc">NQ 54-NQ/ĐU</span><p>Cụ thể hóa Nghị quyết 24 phù hợp nhiệm vụ của KĐN</p></div><div class="md"><b>16</b><span>THÁNG 03</span></div></div>
+   <div class="mi dn" style="--a:#E0621B"><div class="mc"><span class="doc">CTr 18-CTr/ĐU · TCT</span><p>Thực hiện Nghị quyết Đại hội XIV</p></div><div class="md"><b>25</b><span>THÁNG 03</span></div></div>
    <div class="mi up" style="--a:#1B2A7A"><div class="mc"><span class="doc">NQ 58-NQ/ĐU · TCT</span><p>An toàn, an ninh, quốc phòng – quân sự 2026–2030</p></div><div class="md"><b>26</b><span>THÁNG 08</span></div></div>
   </div>
   <div class="strip"><span><i class="ic" data-i="doc"></i>Thông qua Báo cáo tổng kết năm 2025</span><span><i class="ic" data-i="chart" style="--a:#D99A00"></i>Sơ kết 6 tháng đầu năm 2026</span><span><i class="ic" data-i="calendar" style="--a:#8E0E14"></i>Chương trình công tác BCH và KTGS năm 2026</span></div>
@@ -573,15 +629,15 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
  <div class="bd">
   <div class="grid g75" style="flex:1">
    <div class="tiles">
-    <div class="tile" style="--a:#C8102E"><i class="ic" data-i="cog"></i><div><h4>Đổi mới bộ máy</h4><p>Tái cơ cấu tinh gọn, nâng cao năng suất (NQ 346-NQ/ĐU)</p></div></div>
-    <div class="tile" style="--a:#D99A00"><i class="ic" data-i="users"></i><div><h4>Luân chuyển nội bộ</h4><p>Tạo nguồn dự phòng; chuyển đổi chức danh trưởng ca, đốc công</p></div></div>
-    <div class="tile" style="--a:#8E0E14"><i class="ic" data-i="search"></i><div><h4>Rà soát đảng viên</h4><p>Lịch sử chính trị, yếu tố nước ngoài (CV 63-CV/BTC)</p></div></div>
-    <div class="tile" style="--a:#E0621B"><i class="ic" data-i="doc"></i><div><h4>Phân công BCH</h4><p>Cập nhật nhiệm vụ Ủy viên BCH (QĐ 74, 76-QĐ/ĐU)</p></div></div>
-    <div class="tile" style="--a:#1B2A7A"><i class="ic" data-i="chart"></i><div><h4>Đánh giá cán bộ</h4><p>Hằng quý (HD 14-HD/ĐU) và năm 2026 (KH 39-KH/ĐU)</p></div></div>
-    <div class="tile" style="--a:#C8102E"><i class="ic" data-i="target"></i><div><h4>Quy hoạch cán bộ</h4><p>Rà soát, cập nhật quy hoạch cấp ủy và cán bộ lãnh đạo, quản lý</p></div></div>
+    <div class="tile" style="--a:#C8102E"><i class="ic" data-i="cog"></i><div><h4>Đổi mới bộ máy</h4><p>Tái cơ cấu tinh gọn bộ máy, nâng cao năng suất lao động theo Nghị quyết <span style="white-space:nowrap">346-NQ/ĐU</span>.</p></div></div>
+    <div class="tile" style="--a:#D99A00"><i class="ic" data-i="users"></i><div><h4>Luân chuyển nội bộ</h4><p>Tạo nguồn dự phòng; chuyển đổi chức danh quản lý bộ phận, trưởng ca, đốc công.</p></div></div>
+    <div class="tile" style="--a:#8E0E14"><i class="ic" data-i="search"></i><div><h4>Rà soát đảng viên</h4><p>Rà soát đảng viên có lịch sử chính trị, yếu tố nước ngoài theo <span style="white-space:nowrap">CV 63-CV/BTC</span>.</p></div></div>
+    <div class="tile" style="--a:#E0621B"><i class="ic" data-i="doc"></i><div><h4>Phân công BCH</h4><p>Cập nhật, phân công lại nhiệm vụ các Ủy viên BCH theo <span style="white-space:nowrap">QĐ 74, 76-QĐ/ĐU</span>.</p></div></div>
+    <div class="tile" style="--a:#1B2A7A"><i class="ic" data-i="chart"></i><div><h4>Đánh giá cán bộ</h4><p>Đánh giá cán bộ hằng quý <span style="white-space:nowrap">(HD 14-HD/ĐU)</span> và năm 2026 <span style="white-space:nowrap">(KH 39-KH/ĐU)</span>.</p></div></div>
+    <div class="tile" style="--a:#C8102E"><i class="ic" data-i="target"></i><div><h4>Quy hoạch cán bộ</h4><p>Rà soát, cập nhật quy hoạch cấp ủy và cán bộ lãnh đạo, quản lý các cấp.</p></div></div>
    </div>
    <div class="dpanel"><div class="kick2">BAN CHẤP HÀNH ĐẢNG BỘ</div>
-    <div class="donut" style="--p:50%"><div><b>03<small>/06</small></b><span>Ủy viên hiện có</span></div></div>
+    <div class="donut" style="--p:50%"><div><b><b class="cnt" data-v="3" data-p="2">03</b><small>/06</small></b><span>Ủy viên hiện có</span></div></div>
     <p>Đại hội bầu 06 đồng chí; giảm do thay đổi người đứng đầu, điều động, luân chuyển nhân sự của TCT.</p>
     <div class="tagline">Trọng tâm 2027: kiện toàn cấp ủy nhiệm kỳ 2025–2030</div></div>
   </div>
@@ -590,7 +646,7 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
 <section class="slide" data-part="03 · Xây dựng Đảng" data-title="Hệ thống tổ chức Đảng bộ KĐN">
  <div class="bd">
   <div class="hq"><div class="hqe"><svg  viewBox="0 0 24 24"><defs><linearGradient id="ghq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1A8"/><stop offset=".45" stop-color="#FFD23F"/><stop offset="1" stop-color="#D89A00"/></linearGradient></defs><path fill="url(#ghq)" d="M22 20.59L20.59 22L17.45 18.86C16.89 19.23 16.3 19.56 15.66 19.78C14 20.36 12.2 20.4 10.53 19.88C9.5 19.58 8.56 19.05 7.75 18.37L4.56 21.56C4 22.15 3.03 22.15 2.44 21.56C1.86 21 1.86 20 2.44 19.44L5.82 16.06L8.47 15.54C9.19 16.45 10.19 17.13 11.28 17.5C12.44 17.85 13.72 17.84 14.87 17.46C15.16 17.37 15.44 17.26 15.7 17.12L7.6 9L5.83 10.78L3 7.95L7.95 3L12.19 4.41L9 7.6L17.31 15.89C17.5 15.71 17.65 15.53 17.8 15.33C19.3 13.36 19.42 10.42 18.09 8C16.78 5.57 14.5 3.55 12 2C13.41 2.5 14.76 3.17 16 4.04C17.24 4.91 18.43 5.93 19.33 7.25C20.23 8.54 20.87 10.12 21 11.79C21.1 13.47 20.66 15.23 19.7 16.65C19.5 17 19.24 17.28 19 17.56L22 20.59Z"/></svg></div><div class="hqt"><b>ĐẢNG BỘ CHI NHÁNH KHÍ ĐÔNG NAM BỘ</b><small>Trực thuộc Đảng bộ Tổng công ty Khí Việt Nam</small></div>
-   <div class="hqs"><span><b>111</b>Đảng viên</span><span><b>110</b>Chính thức</span><span><b>01</b>Dự bị</span><span><b>05</b>Chi bộ</span></div></div>
+   <div class="hqs"><span><b class="cnt" data-v="111">111</b>Đảng viên</span><span><b class="cnt" data-v="110">110</b>Chính thức</span><span><b class="cnt" data-v="1" data-p="2">01</b>Dự bị</span><span><b class="cnt" data-v="5" data-p="2">05</b>Chi bộ</span></div></div>
   <div class="grid cbs" style="flex:1">
    <div class="cbk" style="--a:#C8102E"><span class="cbn">CHI BỘ 01</span><i class="ic lg" data-i="doc"></i><b>Văn phòng</b></div>
    <div class="cbk" style="--a:#D99A00"><span class="cbn">CHI BỘ 02</span><i class="ic lg" data-i="shield"></i><b>An toàn – Kế hoạch Đầu tư</b></div>
@@ -609,13 +665,13 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
     <div class="lg3"><span><i style="background:#C8102E"></i>110 chính thức</span><span><i style="background:#D99A00"></i>01 dự bị</span></div></div>
    <div class="card"><h3><i class="ic" data-i="chart"></i>Biến động đảng viên trong năm 2026</h3>
     <div class="hbs">
-     <div class="hb" style="--a:#C8102E"><span>Chuyển sinh hoạt đi</span><div class="tr"><i style="width:100.0%"></i></div><b>16</b></div>
-     <div class="hb" style="--a:#D99A00"><span>Trao huy hiệu Đảng</span><div class="tr"><i style="width:31.2%"></i></div><b>05</b></div>
-     <div class="hb" style="--a:#8E0E14"><span>Chuyển đảng chính thức</span><div class="tr"><i style="width:18.8%"></i></div><b>03</b></div>
-     <div class="hb" style="--a:#E0621B"><span>Kết nạp đảng viên mới</span><div class="tr"><i style="width:6.2%"></i></div><b>01</b></div>
-     <div class="hb" style="--a:#1B2A7A"><span>Tiếp nhận đảng viên</span><div class="tr"><i style="width:6.2%"></i></div><b>01</b></div>
+     <div class="hb" style="--a:#C8102E"><span>Chuyển sinh hoạt đi</span><div class="tr"><i style="width:100.0%"></i></div><b class="cnt" data-v="16" data-p="2">16</b></div>
+     <div class="hb" style="--a:#D99A00"><span>Trao huy hiệu Đảng</span><div class="tr"><i style="width:31.2%"></i></div><b class="cnt" data-v="5" data-p="2">05</b></div>
+     <div class="hb" style="--a:#8E0E14"><span>Chuyển đảng chính thức</span><div class="tr"><i style="width:18.8%"></i></div><b class="cnt" data-v="3" data-p="2">03</b></div>
+     <div class="hb" style="--a:#E0621B"><span>Kết nạp đảng viên mới</span><div class="tr"><i style="width:6.2%"></i></div><b class="cnt" data-v="1" data-p="2">01</b></div>
+     <div class="hb" style="--a:#1B2A7A"><span>Tiếp nhận đảng viên</span><div class="tr"><i style="width:6.2%"></i></div><b class="cnt" data-v="1" data-p="2">01</b></div>
     </div>
-    <div class="pipe"><span class="pl">NGUỒN PHÁT TRIỂN ĐẢNG</span><span class="pc"><b>01</b>hồ sơ trình TCT</span><span class="pc"><b>02</b>đang làm thủ tục</span></div>
+    <div class="pipe"><span class="pl">NGUỒN PHÁT TRIỂN ĐẢNG</span><span class="pc"><b class="cnt" data-v="1" data-p="2">01</b>hồ sơ trình TCT</span><span class="pc"><b class="cnt" data-v="2" data-p="2">02</b>đang làm thủ tục</span></div>
    </div>
   </div>
  </div>
@@ -625,13 +681,13 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
   <div class="grid g57 fill">
    <div class="card"><h3><i class="ic" data-i="flag"></i>Tổ chức đảng</h3>
     <table class="tbl"><tr><th>Tổ chức</th><th>Mức đề xuất</th><th>SL</th></tr>
-     <tr><td>Đảng bộ KĐN</td><td>Hoàn thành xuất sắc nhiệm vụ</td><td class="n">01</td></tr>
-     <tr><td>Chi bộ trực thuộc</td><td>Hoàn thành xuất sắc nhiệm vụ</td><td class="n">01</td></tr>
-     <tr><td>Chi bộ trực thuộc</td><td>Hoàn thành tốt nhiệm vụ</td><td class="n">04</td></tr></table></div>
+     <tr><td>Đảng bộ KĐN</td><td>Hoàn thành xuất sắc nhiệm vụ</td><td class="n"><b class="cnt" data-v="1" data-p="2">01</b></td></tr>
+     <tr><td>Chi bộ trực thuộc</td><td>Hoàn thành xuất sắc nhiệm vụ</td><td class="n"><b class="cnt" data-v="1" data-p="2">01</b></td></tr>
+     <tr><td>Chi bộ trực thuộc</td><td>Hoàn thành tốt nhiệm vụ</td><td class="n"><b class="cnt" data-v="4" data-p="2">04</b></td></tr></table></div>
    <div class="card" style="--a:#D99A00"><h3><i class="ic" data-i="users"></i>Đảng viên (111 đồng chí)</h3>
-    <div class="grid g2"><div class="kpi sm" style="--a:#D99A00;padding:.6cqw"><div class="v"><b class="cnt" data-v="18">18</b></div><div class="l">Hoàn thành xuất sắc</div><div class="s">16,2%</div></div>
-     <div class="kpi sm" style="--a:#C8102E;padding:.6cqw"><div class="v"><b class="cnt" data-v="93">93</b></div><div class="l">Hoàn thành tốt</div><div class="s">83,8%</div></div></div>
-    <div class="stack"><div style="width:16.2%;background:#D99A00">16,2%</div><div style="width:83.8%;background:#C8102E">83,8%</div></div>
+    <div class="grid g2"><div class="kpi sm" style="--a:#D99A00;padding:.6cqw"><div class="v"><b class="cnt" data-v="18">18</b></div><div class="l">Hoàn thành xuất sắc</div><div class="s"><b class="cnt" data-v="16.2" data-d="1">16,2</b>%</div></div>
+     <div class="kpi sm" style="--a:#C8102E;padding:.6cqw"><div class="v"><b class="cnt" data-v="93">93</b></div><div class="l">Hoàn thành tốt</div><div class="s"><b class="cnt" data-v="83.8" data-d="1">83,8</b>%</div></div></div>
+    <div class="stack"><div style="width:16.2%;background:#D99A00"><b class="cnt" data-v="16.2" data-d="1">16,2</b>%</div><div style="width:83.8%;background:#C8102E"><b class="cnt" data-v="83.8" data-d="1">83,8</b>%</div></div>
     <div class="legend"><span><i style="background:#D99A00"></i>HTXS nhiệm vụ</span><span><i style="background:#C8102E"></i>HT tốt nhiệm vụ</span></div></div>
   </div>
   <div class="callout">100% tổ chức đảng và đảng viên được đề xuất xếp loại từ “Hoàn thành tốt nhiệm vụ” trở lên (theo KH 39-KH/ĐU của Đảng ủy TCT).</div>
@@ -664,8 +720,8 @@ ul.ck li::before{content:'✓';position:absolute;left:0;top:.1cqw;width:1.8cqw;h
     <h4>vi phạm kỷ luật</h4><p>Không có đảng viên vi phạm Điều lệ Đảng phải thi hành kỷ luật trong năm 2026.</p></div>
    <div class="card"><h3><i class="ic" data-i="search"></i>Kiểm tra, giám sát 2026</h3>
     <table class="mx"><tr><th></th><th>Kiểm tra<br>chấp hành</th><th>Giám sát<br>chuyên đề</th></tr>
-     <tr><td>Đảng ủy</td><td><span class="ok">✓</span>01 chi bộ</td><td><span class="ok">✓</span>01 chi bộ</td></tr>
-     <tr><td>UBKT Đảng ủy</td><td><span class="ok">✓</span>01 chi bộ</td><td><span class="ok">✓</span>01 chi bộ</td></tr></table>
+     <tr><td>Đảng ủy</td><td><span class="ok">✓</span><b class="cnt" data-v="1" data-p="2">01</b> chi bộ</td><td><span class="ok">✓</span><b class="cnt" data-v="1" data-p="2">01</b> chi bộ</td></tr>
+     <tr><td>UBKT Đảng ủy</td><td><span class="ok">✓</span><b class="cnt" data-v="1" data-p="2">01</b> chi bộ</td><td><span class="ok">✓</span><b class="cnt" data-v="1" data-p="2">01</b> chi bộ</td></tr></table>
     <p>Giám sát thường xuyên các chi bộ; tiếp đoàn giám sát chuyên đề của UBKT Đảng ủy TCT (QĐ 17-QĐ/UBKTĐU).</p></div>
    <div class="grid" style="grid-template-rows:1fr 1fr">
     <div class="card dark"><h3><i class="ic" data-i="lock" style="--a:#D99A00"></i>Phòng, chống TN, LP, TC</h3><p>Ban hành KH 55-KH/ĐU; quán triệt NQ 04-NQ/TW, CTr 22-CTrHĐ/TU của Thành ủy.</p></div>
@@ -809,15 +865,15 @@ $('.ag-list').forEach(a=>{if(parts.length<=4)a.classList.add('one');a.innerHTML=
 $('.ic[data-i]').forEach(e=>e.innerHTML='<svg viewBox="0 0 24 24"><path d="'+(IC[e.dataset.i]||IC.star)+'"/></svg>');
 $('.bars').forEach(b=>{const bs=$('.bar',b),mx=+b.dataset.max||Math.max(...bs.map(x=>+x.dataset.v))*1.15;
  bs.forEach((x,k)=>{x.style.setProperty('--h',(+x.dataset.v/mx*100)+'%');x.style.setProperty('--k',k);
- x.innerHTML='<b>'+x.dataset.v+'</b><i></i><span>'+(x.dataset.l||'')+'</span>'});});
+ x.innerHTML='<b class="cnt" data-v="'+x.dataset.v+'">'+x.dataset.v+'</b><i></i><span>'+(x.dataset.l||'')+'</span>'});});
 $('.org .row').forEach(r=>r.style.setProperty('--l',(50/r.children.length)+'%'));
 /* hiệu ứng tự động */
 $('.slide .bd').forEach(bd=>{let k=0;const add=e=>{if(e.closest('[data-noanim]')||e.classList.contains('rv'))return;e.classList.add('rv');e.style.setProperty('--d',k++)};
  [...bd.children].forEach(c=>{if(c.classList.contains('grid')||c.classList.contains('tl')||c.classList.contains('flow')||c.classList.contains('ag-list'))[...c.children].forEach(add);
  else if(c.classList.contains('org')){[...c.children].forEach(x=>x.classList.contains('row')?[...x.children].forEach(add):add(x))}else add(c)});});
-const fmt=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmt=(v,d)=>v.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const count=s=>$('.cnt',s).forEach(c=>{if(c._d)return;c._d=1;const v=+c.dataset.v,d=+(c.dataset.d||0),t0=performance.now();
- const st=t=>{const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);c.textContent=fmt(v*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
+ const st=t=>{const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);c.textContent=fmt(v*e,d).padStart(+(c.dataset.p||0),'0');if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
 /* mục lục bên trái */
 const toc=document.createElement('aside');toc.className='toc';
 toc.innerHTML='<div class="th"></div>'+S.map((s,i)=>{const p=s.dataset.part,pr=i?S[i-1].dataset.part:null;
@@ -825,9 +881,9 @@ toc.innerHTML='<div class="th"></div>'+S.map((s,i)=>{const p=s.dataset.part,pr=i
 document.body.prepend(toc);
 document.body.insertAdjacentHTML('afterbegin','<div class="prog"></div><div class="nav"><button id="bt" title="Mục lục (T)">☰</button><button id="bl" title="Bút laser (L)">●</button><button id="bf" title="Toàn màn hình (F)">⛶</button></div><div class="laser"></div>');
 let cur=0;const links=$('.toc a'),prog=document.querySelector('.prog');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=e.target;s.classList.add('in');count(s);cur=S.indexOf(s);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>=.55){const s=e.target;s.classList.add('in');count(s);cur=S.indexOf(s);
  links.forEach(a=>a.classList.toggle('on',+a.dataset.k===cur));const a=links[cur];if(a)a.scrollIntoView({block:'nearest'});
- prog.style.width=((cur+1)/S.length*100)+'%';}}),{threshold:.55});
+ prog.style.width=((cur+1)/S.length*100)+'%';}else if(e.intersectionRatio<.3&&!location.search.includes('nofs')){e.target.classList.remove('in');$('.cnt',e.target).forEach(c=>{c._d=0;c.textContent=(0).toString().padStart(+(c.dataset.p||0),'0')})}}),{threshold:[0,.3,.55]});
 S.forEach(s=>io.observe(s));
 const go=i=>{i=Math.max(0,Math.min(S.length-1,i));S[i].scrollIntoView({behavior:'smooth',block:'center'})};
 toc.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();go(+a.dataset.k);document.body.classList.remove('toc-on')});
@@ -843,7 +899,7 @@ document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))re
  else if(k==='f'||k==='F')fs();else if(k==='l'||k==='L')lz();else if(k==='t'||k==='T')document.body.classList.toggle('toc-on');});
 /* màn hình chào: bấm để trình chiếu toàn màn hình (bỏ qua bằng ?nofs) */
 if(!Q.has('nofs')){const st=document.createElement('div');st.id='start';st.innerHTML='<div class="b">▶ Bấm để trình chiếu</div><small>F: toàn màn hình · L: laser · T: mục lục · Esc: thoát</small>';
- document.body.appendChild(st);st.onclick=()=>{st.remove();fs();go(0)};}
+ document.body.appendChild(st);st.onclick=()=>{st.remove();fs();go(0);const s0=S[0];s0.classList.remove('in');void s0.offsetWidth;setTimeout(()=>s0.classList.add('in'),60)};}
 else S.forEach(s=>{s.classList.add('in');$('.cnt',s).forEach(c=>c._d=1)});
 })();
 </script>
